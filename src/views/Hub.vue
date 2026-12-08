@@ -13,11 +13,6 @@ const toggleLanguage = () => {
 }
 
 const currentLangLabel = computed(() => (locale.value === 'en' ? 'RU' : 'EN'))
-const lucentHref = computed(() =>
-  locale.value === 'ru'
-    ? 'https://nikalaichyksiarhei.github.io/LuCent/ru/'
-    : 'https://nikalaichyksiarhei.github.io/LuCent/'
-)
 </script>
 
 <template>
@@ -27,7 +22,7 @@ const lucentHref = computed(() =>
 
     <section class="hub-center">
       <div class="hub-grid">
-        <a :href="lucentHref" class="app-card app-card-lucent">
+        <a href="https://nikalaichyksiarhei.github.io/LuCent/" class="app-card app-card-lucent">
           <div class="app-card-inner">
             <img :src="lucentIcon" alt="LuCent App Icon" class="app-icon" />
             <div class="app-meta">

@@ -1,16 +1,23 @@
 <script setup>
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
+import { saveLocale } from '@/i18n'
 import lucentIcon from '@/assets/img/AppIconDark.webp'
 import clipfxIcon from '@/assets/img/ClipFXIcon.png'
 
 const { t, locale } = useI18n()
 
 const toggleLanguage = () => {
-  locale.value = locale.value === 'en' ? 'ru' : 'en'
+  const next = locale.value === 'en' ? 'ru' : 'en'
+  locale.value = saveLocale(next)
 }
 
 const currentLangLabel = computed(() => (locale.value === 'en' ? 'RU' : 'EN'))
+const lucentHref = computed(() =>
+  locale.value === 'ru'
+    ? 'https://nikalaichyksiarhei.github.io/LuCent/ru/'
+    : 'https://nikalaichyksiarhei.github.io/LuCent/'
+)
 </script>
 
 <template>
@@ -20,7 +27,7 @@ const currentLangLabel = computed(() => (locale.value === 'en' ? 'RU' : 'EN'))
 
     <section class="hub-center">
       <div class="hub-grid">
-        <a href="https://nikalaichyksiarhei.github.io/LuCent/" class="app-card app-card-lucent">
+        <a :href="lucentHref" class="app-card app-card-lucent">
           <div class="app-card-inner">
             <img :src="lucentIcon" alt="LuCent App Icon" class="app-icon" />
             <div class="app-meta">

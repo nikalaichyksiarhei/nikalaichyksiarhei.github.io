@@ -2,12 +2,14 @@
 import { useI18n } from 'vue-i18n'
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
+import { saveLocale } from '@/i18n'
 
 const { t, locale } = useI18n()
 const route = useRoute()
 
 const toggleLanguage = () => {
-  locale.value = locale.value === 'en' ? 'ru' : 'en'
+  const next = locale.value === 'en' ? 'ru' : 'en'
+  locale.value = saveLocale(next)
 }
 
 const currentLangLabel = computed(() => locale.value === 'en' ? 'RU' : 'EN')

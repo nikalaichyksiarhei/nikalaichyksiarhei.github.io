@@ -2,7 +2,7 @@
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import lucentIcon from '@/assets/img/AppIconDark.webp'
-import tapfxIcon from '@/assets/img/TapFXIcon.png'
+import clipfxIcon from '@/assets/img/ClipFXIcon.png'
 
 const { t, locale } = useI18n()
 
@@ -41,7 +41,7 @@ const currentLangLabel = computed(() => (locale.value === 'en' ? 'RU' : 'EN'))
       </header>
 
       <div class="hub-grid">
-        <router-link to="/lucent" class="app-card app-card-lucent">
+        <a href="https://nikalaichyksiarhei.github.io/LuCent/" class="app-card app-card-lucent">
           <div class="app-card-inner">
             <img :src="lucentIcon" alt="LuCent App Icon" class="app-icon" />
             <div class="app-meta">
@@ -59,17 +59,17 @@ const currentLangLabel = computed(() => (locale.value === 'en' ? 'RU' : 'EN'))
               </svg>
             </span>
           </div>
-        </router-link>
+        </a>
 
-        <a href="./tapfx/" class="app-card app-card-tapfx">
+        <a href="https://nikalaichyksiarhei.github.io/ClipFX/" class="app-card app-card-tapfx">
           <div class="app-card-inner">
-            <img :src="tapfxIcon" alt="TapFX App Icon" class="app-icon" />
+            <img :src="clipfxIcon" alt="ClipFX App Icon" class="app-icon" />
             <div class="app-meta">
               <div class="app-title-row">
-                <h2>TapFX</h2>
-                <span class="app-badge app-badge-tapfx">{{ t('hub.tapfxBadge') }}</span>
+                <h2>ClipFX</h2>
+                <span class="app-badge app-badge-tapfx">{{ t('hub.clipfxBadge') }}</span>
               </div>
-              <p>{{ t('hub.tapfxDesc') }}</p>
+              <p>{{ t('hub.clipfxDesc') }}</p>
             </div>
             <span class="app-cta">
               <span>{{ t('hub.open') }}</span>

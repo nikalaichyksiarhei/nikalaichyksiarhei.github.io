@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TapFX — On-Device Optical Video Effects for iOS</title>
+  <meta name="description" content="TapFX is a 100% on-device iOS & iPadOS video editor with 3D Optical Tilt-Shift, HDR RGBAh rendering, 8 effects, and zero watermarks.">
+  <meta property="og:title" content="TapFX — On-Device Optical Video Effects">
+  <meta property="og:description" content="3D Optical Tilt-Shift, HDR-safe Cinema LUT, Pro-Mist Dream Glow, Retro VHS, and clean 1080p SDR export with zero watermarks.">
+  <meta property="og:image" content="https://nikalaichyksiarhei.github.io/tapfx/assets/app-icon.png">
+  <meta property="og:url" content="https://nikalaichyksiarhei.github.io/tapfx/">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#121212">
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./i18n.js"></script>
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="./" class="brand">
+        <img src="./assets/app-icon.png" alt="TapFX App Icon">
+        <span>TapFX</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigation">
+        <a href="./" aria-current="page">
+          <span data-lang-only="en">Overview</span>
+          <span data-lang-only="ru">Обзор</span>
+        </a>
+        <a href="./privacy/">
+          <span data-lang-only="en">Privacy</span>
+          <span data-lang-only="ru">Приватность</span>
+        </a>
+        <a href="./support/">
+          <span data-lang-only="en">Support</span>
+          <span data-lang-only="ru">Поддержка</span>
+        </a>
+        <a href="/">
+          <span data-lang-only="en">All Apps</span>
+          <span data-lang-only="ru">Все приложения</span>
+        </a>
+        <button id="langToggle" type="button" class="lang-btn">RU</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <img src="./assets/app-icon.png" alt="TapFX App Icon" class="hero-icon">
+      <div>
+        <span class="pill">
+          <span data-lang-only="en">iOS 17+ · iPhone &amp; iPad · 100% On-Device</span>
+          <span data-lang-only="ru">iOS 17+ · iPhone и iPad · 100% на устройстве</span>
+        </span>
+      </div>
+      <h1>
+        <span data-lang-only="en">Optical video effects.<br>Zero cloud. Zero watermarks.</span>
+        <span data-lang-only="ru">Оптические видеоэффекты.<br>Без облака и водяных знаков.</span>
+      </h1>
+      <p class="hero-sub">
+        <span data-lang-only="en">TapFX renders every frame directly on your iPhone or iPad with Apple Metal, Core Image HDR (RGBAh), and Neural Engine depth estimation. Stack effects live and export clean videos without accounts or tracking.</span>
+        <span data-lang-only="ru">TapFX рендерит каждый кадр прямо на вашем iPhone или iPad на базе Apple Metal, Core Image HDR (RGBAh) и карты глубины Neural Engine. Комбинируйте слои в реальном времени и экспортируйте чистые ролики без аккаунтов и слежки.</span>
+      </p>
+      <div class="hero-actions">
+        <a href="./support/" class="btn btn-primary">
+          <span data-lang-only="en">Support &amp; FAQ</span>
+          <span data-lang-only="ru">Поддержка и FAQ</span>
+        </a>
+        <a href="./privacy/" class="btn btn-secondary">
+          <span data-lang-only="en">Privacy Policy</span>
+          <span data-lang-only="ru">Политика конфиденциальности</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">
+        <span data-lang-only="en">8 Built-In Effects · Multi-Layer Stack</span>
+        <span data-lang-only="ru">8 встроенных эффектов · Стек слоёв</span>
+      </h2>
+      <p class="section-lead">
+        <span data-lang-only="en">Combine up to 4 visual layers and 1 time layer simultaneously with real-time 1080p preview and instant Before/After comparison.</span>
+        <span data-lang-only="ru">Объединяйте до 4 визуальных слоёв и 1 временной слой одновременно с живым превью до 1080p и мгновенным сравнением «До/После».</span>
+      </p>
+
+      <div class="grid-4">
+        <article class="card">
+          <span class="tag" data-lang-only="en">Optics</span>
+          <span class="tag" data-lang-only="ru">Оптика</span>
+          <h3>Tilt-Shift</h3>
+          <p data-lang-only="en">2D Gradient miniature blur plus 3D Optical Scheimpflug focus using on-device Neural Engine depth and Metal bokeh.</p>
+          <p data-lang-only="ru">2D-градиент миниатюры и режим 3D Optical с картой глубины на Neural Engine и физичным Metal-боке.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag" data-lang-only="en">Optics</span>
+          <span class="tag" data-lang-only="ru">Оптика</span>
+          <h3>Radial Blur</h3>
+          <p data-lang-only="en">Interactive focal spotlight with smooth optical falloff and preserved HDR bokeh highlights.</p>
+          <p data-lang-only="ru">Интерактивное пятно фокуса с плавным переходом и сохранением ярких HDR-бликов боке.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag" data-lang-only="en">Stylize</span>
+          <span class="tag" data-lang-only="ru">Стилизация</span>
+          <h3>Cinema LUT</h3>
+          <p data-lang-only="en">HDR-safe film tone curve with 4 calibrated looks (Teal &amp; Gold, Kodak Warm, Moody, Crisp) and elliptical vignette.</p>
+          <p data-lang-only="ru">HDR-безопасная киношная кривая с 4 пресетами и эллиптической виньеткой без клиппинга светов.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag" data-lang-only="en">Stylize</span>
+          <span class="tag" data-lang-only="ru">Стилизация</span>
+          <h3>Dream Glow</h3>
+          <p data-lang-only="en">Two-pass Pro-Mist optical bloom with warm halation around highlights without muddying shadows.</p>
+          <p data-lang-only="ru">Двухступенчатый стеклянный Pro-Mist bloom с тёплым гало вокруг светов без замыливания теней.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag" data-lang-only="en">Stylize</span>
+          <span class="tag" data-lang-only="ru">Стилизация</span>
+          <h3>Retro VHS</h3>
+          <p data-lang-only="en">Horizontal analog chroma blur, subtle tape jitter, Super 8 brightness flicker, and HDR-safe film grain.</p>
+          <p data-lang-only="ru">Аналоговое размытие цветности, микросдвиг ленты, мерцание Super 8 и HDR-безопасное зерно.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag" data-lang-only="en">Stylize</span>
+          <span class="tag" data-lang-only="ru">Стилизация</span>
+          <h3>RGB Glitch</h3>
+          <p data-lang-only="en">Directional chromatic channel shift with musical Beat Pulse attack/decay envelope.</p>
+          <p data-lang-only="ru">Направленный хроматический сдвиг с музыкальной огибающей Beat Pulse.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag" data-lang-only="en">Time</span>
+          <span class="tag" data-lang-only="ru">Время</span>
+          <h3>Auto Timelapse</h3>
+          <p data-lang-only="en">Fit long clips cleanly to any target duration from 5s to 90s for Reels, Shorts, and Stories.</p>
+          <p data-lang-only="ru">Точная подгонка длинных видео под 5–90 секунд для Reels, Shorts и Stories.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag" data-lang-only="en">Time</span>
+          <span class="tag" data-lang-only="ru">Время</span>
+          <h3>Speed</h3>
+          <p data-lang-only="en">9 speed steps from 0.25× slow-mo to 8× fast-forward with Preserve Voice Pitch audio mode.</p>
+          <p data-lang-only="ru">9 ступеней скорости от 0.25× до 8× с сохранением естественного тона голоса.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">
+        <span data-lang-only="en">Transparent Free &amp; TapFX Pro</span>
+        <span data-lang-only="ru">Честные Free и TapFX Pro</span>
+      </h2>
+      <p class="section-lead">
+        <span data-lang-only="en">No export traps, no forced trials, and zero watermarks on the free tier.</span>
+        <span data-lang-only="ru">Никаких ловушек на экспорте и ноль водяных знаков даже на бесплатном уровне.</span>
+      </p>
+
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">Free</span>
+          <h3 data-lang-only="en">Everything needed for clean social videos</h3>
+          <h3 data-lang-only="ru">Всё нужное для чистого монтажа</h3>
+          <ul class="list" data-lang-only="en">
+            <li>All 8 built-in effects (Tilt-Shift 2D Gradient default) &amp; multi-layer stacking</li>
+            <li>Clean 1080p up to 60 fps SDR (H.264 Rec.709) export for TikTok, Reels &amp; Telegram</li>
+            <li>Zero watermarks, zero ads, no duration limits</li>
+            <li>Test-drive Pro features freely in the live 1080p preview</li>
+          </ul>
+          <ul class="list" data-lang-only="ru">
+            <li>Все 8 эффектов (2D Gradient Tilt-Shift по умолчанию) и стек до 4 слоёв</li>
+            <li>Чистый экспорт 1080p до 60 fps SDR (H.264 Rec.709) для соцсетей</li>
+            <li>Без водяных знаков, рекламы и лимитов длительности</li>
+            <li>Свободный тест-драйв Pro-режимов прямо в 1080p-превью</li>
+          </ul>
+        </article>
+
+        <article class="card card-pro">
+          <span class="tag">TapFX Pro · Founders</span>
+          <h3 data-lang-only="en">Full 4K HDR &amp; 3D Neural Depth Optics</h3>
+          <h3 data-lang-only="ru">Полное 4K HDR и 3D-оптика с нейросетью</h3>
+          <ul class="list" data-lang-only="en">
+            <li>Original 4K up to 60 fps &amp; 10-bit HDR (HEVC) export</li>
+            <li>3D Optical Tilt-Shift powered by on-device Depth Anything V2 &amp; Metal bokeh</li>
+            <li>Founders pricing: $19.99 Lifetime (Family Sharing), $14.99/yr Annual, or $2.99/mo Monthly</li>
+            <li>Includes all upcoming Pro tools on your Apple Account</li>
+          </ul>
+          <ul class="list" data-lang-only="ru">
+            <li>Экспорт в оригинальном 4K до 60 fps и 10-bit HDR (HEVC)</li>
+            <li>3D Optical Tilt-Shift с картой глубины Depth Anything V2 и Metal-боке</li>
+            <li>Тарифы Founders: $19.99 навсегда (Семейный доступ), $14.99/год или $2.99/мес</li>
+            <li>Доступ ко всем будущим Pro-инструментам на вашем Apple Account</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <span>&copy; 2026 TapFX · Siarhei Nikalaichyk</span>
+      <div class="footer-links">
+        <a href="./privacy/" data-lang-only="en">Privacy Policy</a>
+        <a href="./privacy/" data-lang-only="ru">Политика конфиденциальности</a>
+        <a href="./support/" data-lang-only="en">Support</a>
+        <a href="./support/" data-lang-only="ru">Поддержка</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms (Apple EULA)</a>
+        <a href="mailto:nikalaichyksiarhei@gmail.com">nikalaichyksiarhei@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
